@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="fr" style="background-color:#f2ead9 !important; color-scheme: light !important;">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light only">
+<meta name="supported-color-schemes" content="light">
+<meta name="theme-color" content="#f2ead9">
+<title>Art'if Coiffure BH — Barbershop, Chambéry</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Oswald:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;1,500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#241d16;
+    --leather:#6b3a2a;
+    --leather-deep:#4a2519;
+    --brass:#b8863f;
+    --navy:#2c3e50;
+    --cream:#f2ead9;
+    --cream-deep:#e8dcc0;
+    --white:#fffcf5;
+    --line:rgba(36,29,22,0.15);
+  }
+  *{margin:0;padding:0;box-sizing:border-box;forced-color-adjust:none;}
+  html{scroll-behavior:smooth;color-scheme:light;}
+  body{
+    background-color:var(--cream) !important;
+    color:var(--ink) !important;
+    font-family:'Oswald',sans-serif;line-height:1.55;
+    -webkit-font-smoothing:antialiased;color-scheme:light;
+  }
+  a{color:inherit;}
+  .eyebrow{
+    font-weight:600;font-size:0.7rem;letter-spacing:0.18em;text-transform:uppercase;
+    color:var(--leather);white-space:nowrap;
+  }
+  h1,h2,h3{font-family:'Bebas Neue',sans-serif;font-weight:400;letter-spacing:0.02em;}
+
+  /* barber pole stripe accent */
+  .pole-stripe{
+    height:5px;width:100%;
+    background:repeating-linear-gradient(135deg,var(--leather) 0 14px,var(--white) 14px 28px,var(--navy) 28px 42px);
+  }
+
+  /* ---------- nav ---------- */
+  header.nav{
+    position:sticky;top:0;z-index:50;
+    background:var(--white);color:var(--ink);
+  }
+  .nav-inner{
+    max-width:1180px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;
+    padding:0.8rem 1.5rem;gap:1rem;
+  }
+  .brand{font-family:'Playfair Display',serif;font-weight:600;font-style:italic;font-size:1.4rem;white-space:nowrap;color:var(--leather-deep);}
+  .brand span{color:var(--brass);font-style:normal;font-family:'Bebas Neue',sans-serif;}
+  nav.links{display:flex;gap:1.2rem;overflow-x:auto;scrollbar-width:none;}
+  nav.links::-webkit-scrollbar{display:none;}
+  nav.links a{
+    font-weight:600;font-size:0.72rem;letter-spacing:0.06em;text-transform:uppercase;
+    text-decoration:none;color:#5c5346;white-space:nowrap;transition:color .2s;
+  }
+  nav.links a:hover{color:var(--leather);}
+  .call-btn{
+    font-weight:700;font-size:0.72rem;letter-spacing:0.04em;text-transform:uppercase;
+    background:var(--leather);color:var(--white);padding:0.55rem 0.9rem;text-decoration:none;
+    white-space:nowrap;flex-shrink:0;
+  }
+
+  /* ---------- hero ---------- */
+  .hero{
+    position:relative;color:var(--ink);
+    background:
+      radial-gradient(ellipse 600px 320px at 20% 10%, rgba(107,58,42,0.09), transparent 60%),
+      radial-gradient(ellipse 500px 300px at 85% 30%, rgba(44,62,80,0.08), transparent 60%),
+      var(--cream-deep);
+    padding:4.5rem 1.5rem 4rem;overflow:hidden;text-align:center;
+  }
+  .hero-inner{max-width:1180px;margin:0 auto;}
+  .hero .eyebrow{margin-bottom:1.1rem;}
+  .hero h1{font-size:clamp(3.2rem,9vw,6rem);line-height:0.95;color:var(--ink);}
+  .hero h1 span{color:var(--leather);}
+  .hero .tagline{
+    font-family:'Playfair Display',serif;font-style:italic;font-weight:500;
+    font-size:1.1rem;color:var(--leather-deep);margin-top:0.4rem;
+  }
+  .hero p.sub{
+    font-size:1rem;max-width:32rem;margin:1.3rem auto 0;color:#4a4436;
+  }
+  .hero .meta{
+    display:flex;flex-wrap:wrap;gap:0.5rem 1.1rem;justify-content:center;margin-top:1.8rem;
+    font-weight:600;font-size:0.78rem;color:#5c5346;
+  }
+  .hero .meta span.dot::before{content:"·";margin:0 0.55rem;color:var(--leather);}
+
+  /* ---------- info strip ---------- */
+  .info-strip{
+    max-width:1180px;margin:0 auto;position:relative;z-index:5;
+    background:var(--white);display:grid;grid-template-columns:repeat(4,1fr);
+    box-shadow:0 16px 36px rgba(36,29,22,0.1);
+  }
+  .info-strip .cell{padding:1.5rem 1.4rem;border-right:1px solid var(--line);}
+  .info-strip .cell:last-child{border-right:none;}
+  .info-strip .cell .eyebrow{display:block;margin-bottom:0.5rem;}
+  .info-strip .cell .val{font-weight:600;font-size:0.92rem;}
+  .info-strip .cell .val small{display:block;font-weight:400;color:#5c5346;font-size:0.78rem;margin-top:0.15rem;}
+
+  /* ---------- section shell ---------- */
+  section{max-width:1180px;margin:0 auto;padding:5rem 1.5rem;}
+  .section-head{
+    display:flex;align-items:baseline;gap:1rem;flex-wrap:wrap;
+    margin-bottom:2.4rem;padding-bottom:1.1rem;border-bottom:2px solid var(--ink);
+  }
+  .section-head h2{font-size:clamp(2.4rem,4.5vw,3.4rem);}
+  .section-head .eyebrow{transform:translateY(-4px);}
+
+  .subhead{
+    font-family:'Playfair Display',serif;font-style:italic;font-weight:600;font-size:1.4rem;
+    color:var(--leather-deep);margin:2.4rem 0 1rem;
+  }
+  .subhead:first-child{margin-top:0;}
+
+  /* ---------- price rows ---------- */
+  .dish-row{
+    display:flex;justify-content:space-between;align-items:baseline;gap:1rem;
+    padding:0.85rem 0;border-bottom:1px dotted var(--line);
+  }
+  .dish-row:last-child{border-bottom:none;}
+  .dish-row .name{font-weight:600;font-size:0.98rem;font-family:'Oswald',sans-serif;}
+  .dish-row .desc{display:block;font-weight:400;font-size:0.82rem;color:#5c5346;margin-top:0.2rem;}
+  .dish-row .price{font-weight:700;font-size:0.94rem;color:var(--leather);white-space:nowrap;font-family:'Oswald',sans-serif;}
+
+  /* ---------- card grid ---------- */
+  .card-grid{
+    display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+    gap:1.5px;background:var(--line);border:1px solid var(--line);
+  }
+  .card{background:var(--white);padding:1.6rem 1.4rem;display:flex;flex-direction:column;gap:0.4rem;}
+  .card .top{display:flex;justify-content:space-between;align-items:baseline;gap:0.8rem;}
+  .card h3{font-weight:600;font-size:1rem;font-family:'Oswald',sans-serif;}
+  .card .price{font-weight:700;font-size:0.9rem;color:var(--leather);white-space:nowrap;}
+  .card p{font-size:0.83rem;color:#5c5346;}
+
+  /* ---------- formule callout ---------- */
+  .formule-band{
+    background:var(--white);border:1px solid var(--line);border-top:3px solid var(--leather);
+    padding:2rem 1.8rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;
+  }
+  .formule-band h3{font-family:'Playfair Display',serif;font-style:italic;font-weight:600;font-size:1.5rem;color:var(--leather-deep);}
+  .formule-band .amt{font-family:'Bebas Neue',sans-serif;font-size:2.2rem;color:var(--leather);}
+
+  .price-note{
+    font-size:0.85rem;color:#5c5346;margin-top:1.4rem;
+    border-left:3px solid var(--leather);padding-left:0.9rem;
+  }
+
+  /* ---------- footer ---------- */
+  footer{background:var(--cream-deep);color:#4a4436;padding:3.6rem 1.5rem 2.2rem;}
+  .foot-inner{
+    max-width:1180px;margin:0 auto;display:grid;grid-template-columns:1.3fr 1fr 1fr;
+    gap:2.4rem;padding-bottom:2.2rem;border-bottom:1px solid var(--line);
+  }
+  footer h3{color:var(--leather-deep);font-family:'Playfair Display',serif;font-style:italic;font-weight:600;font-size:1.8rem;margin-bottom:0.8rem;}
+  footer p{font-size:0.9rem;max-width:24rem;}
+  .foot-links a{display:block;text-decoration:none;font-size:0.9rem;padding:0.3rem 0;color:#4a4436;}
+  .foot-links a:hover{color:var(--leather);}
+  .bottom-line{
+    max-width:1180px;margin:1.4rem auto 0;display:flex;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;
+    font-size:0.68rem;color:#8a8170;
+  }
+
+  .reveal{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease;}
+  .reveal.in{opacity:1;transform:translateY(0);}
+
+  @media (max-width:760px){
+    .info-strip{grid-template-columns:1fr 1fr;}
+    .info-strip .cell:nth-child(2){border-right:none;}
+    .info-strip .cell{border-bottom:1px solid var(--line);}
+    section{padding:3.4rem 1.2rem;}
+    .foot-inner{grid-template-columns:1fr;}
+  }
+  @media (prefers-reduced-motion: reduce){
+    .reveal{transition:none;opacity:1;transform:none;}
+  }
+</style>
+</head>
+<body style="background-color:#f2ead9 !important; color:#241d16 !important;">
+
+<div class="pole-stripe"></div>
+<header class="nav">
+  <div class="nav-inner">
+    <div class="brand">Art'if <span>BH</span></div>
+    <nav class="links">
+      <a href="#coupes">Coupes</a>
+      <a href="#barbe">Barbe & Rasage</a>
+      <a href="#formules">Formules</a>
+      <a href="#infos">Infos</a>
+    </nav>
+    <a class="call-btn" href="tel:0956536629">09 56 53 66 29</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-inner">
+    <span class="eyebrow">Chambéry · Barbershop</span>
+    <h1>Art'if <span>Coiffure</span></h1>
+    <div class="tagline">Salon de coiffure — Barber — Visagiste</div>
+    <p class="sub">Coupe classique et tendance, taille de barbe et rasage traditionnel, dans un esprit barbershop au cœur de Chambéry.</p>
+    <div class="meta">
+      <span>5,0 · 15 avis</span>
+      <span class="dot">73 Av. de Turin</span>
+      <span class="dot">Coiffure Homme & Barbe</span>
+    </div>
+  </div>
+</section>
+
+<div class="info-strip reveal">
+  <div class="cell">
+    <span class="eyebrow">Adresse</span>
+    <div class="val">73 Av. de Turin<br><small>73000 Chambéry</small></div>
+  </div>
+  <div class="cell">
+    <span class="eyebrow">Horaires</span>
+    <div class="val">Lun.–Ven. : 9h–12h, 14h–19h<br><small>Samedi : 9h–19h</small></div>
+  </div>
+  <div class="cell">
+    <span class="eyebrow">Téléphone</span>
+    <div class="val">09 56 53 66 29<br><small>Sur rendez-vous</small></div>
+  </div>
+  <div class="cell">
+    <span class="eyebrow">Avis</span>
+    <div class="val">5,0 / 5<br><small>15 avis Google</small></div>
+  </div>
+</div>
+
+<section id="coupes">
+  <div class="section-head reveal">
+    <h2>Coupes</h2>
+    <span class="eyebrow">Classique & tendance</span>
+  </div>
+  <div class="card-grid reveal">
+    <div class="card">
+      <div class="top"><h3>Coupe Classique</h3><span class="price">22 €</span></div>
+      <p>Shampooing, coupe, coiffage.</p>
+    </div>
+    <div class="card">
+      <div class="top"><h3>Coupe Tendance</h3><span class="price">26 €</span></div>
+      <p>Dégradé, texture, finitions précises aux ciseaux.</p>
+    </div>
+    <div class="card">
+      <div class="top"><h3>Coupe Tondeuse</h3><span class="price">18 €</span></div>
+    </div>
+    <div class="card">
+      <div class="top"><h3>Coupe Enfant</h3><span class="price">16 €</span></div>
+      <p>Moins de 12 ans.</p>
+    </div>
+  </div>
+</section>
+
+<section id="barbe">
+  <div class="section-head reveal">
+    <h2>Barbe & Rasage</h2>
+    <span class="eyebrow">Taille, dessin & rasage traditionnel</span>
+  </div>
+  <div class="reveal">
+    <div class="dish-row"><div class="name">Taille de Barbe<span class="desc">Tondeuse et finitions ciseaux</span></div><span class="price">14 €</span></div>
+    <div class="dish-row"><div class="name">Dessin de Barbe<span class="desc">Contours précis au rasoir</span></div><span class="price">16 €</span></div>
+    <div class="dish-row"><div class="name">Rasage Traditionnel<span class="desc">Serviette chaude, rasoir, soin après-rasage</span></div><span class="price">20 €</span></div>
+  </div>
+
+  <div class="subhead">Visagiste</div>
+  <div class="reveal">
+    <div class="dish-row"><div class="name">Conseil Visagiste<span class="desc">Coupe et barbe adaptées à la forme du visage</span></div><span class="price">Inclus sur devis</span></div>
+  </div>
+</section>
+
+<section id="formules">
+  <div class="section-head reveal">
+    <h2>Formule Coupe & Barbe</h2>
+    <span class="eyebrow">La combinaison la plus demandée</span>
+  </div>
+  <div class="formule-band reveal">
+    <div>
+      <h3>Coupe + Taille de Barbe</h3>
+      <p style="font-size:0.87rem;color:#5c5346;margin-top:0.4rem;">Coupe au choix (classique ou tendance) et taille de barbe complète.</p>
+    </div>
+    <div class="amt">32 €</div>
+  </div>
+  <p class="price-note">Tarifs indicatifs — un devis peut être proposé sur place selon la prestation souhaitée.</p>
+</section>
+
+<section id="infos">
+  <div class="section-head reveal">
+    <h2>Horaires & Accès</h2>
+    <span class="eyebrow">Sur rendez-vous</span>
+  </div>
+  <div class="card-grid reveal">
+    <div class="card"><div class="top"><h3>Lundi</h3><span class="price">9h–12h, 14h–19h</span></div></div>
+    <div class="card"><div class="top"><h3>Mardi</h3><span class="price">9h–12h, 14h–19h</span></div></div>
+    <div class="card"><div class="top"><h3>Mercredi</h3><span class="price">9h–12h, 14h–19h</span></div></div>
+    <div class="card"><div class="top"><h3>Jeudi</h3><span class="price">9h–12h, 14h–19h</span></div></div>
+    <div class="card"><div class="top"><h3>Vendredi</h3><span class="price">9h–12h, 14h–19h</span></div></div>
+    <div class="card"><div class="top"><h3>Samedi</h3><span class="price">9h–19h</span></div></div>
+    <div class="card"><div class="top"><h3>Dimanche</h3><span class="price">Fermé</span></div></div>
+  </div>
+</section>
+
+<footer>
+  <div class="foot-inner">
+    <div>
+      <h3>Art'if Coiffure BH</h3>
+      <p>Barbershop à Chambéry : coupe homme, taille de barbe et rasage traditionnel, 73 Av. de Turin.</p>
+    </div>
+    <div class="foot-links">
+      <span class="eyebrow">Explorer</span>
+      <a href="#coupes">Coupes</a>
+      <a href="#barbe">Barbe & Rasage</a>
+      <a href="#formules">Formules</a>
+      <a href="#infos">Horaires</a>
+    </div>
+    <div class="foot-links">
+      <span class="eyebrow">Contact</span>
+      <a href="tel:0956536629">09 56 53 66 29</a>
+      <a href="https://www.google.com/maps/search/?api=1&query=73+Av.+de+Turin+73000+Chambery" target="_blank" rel="noopener">Itinéraire</a>
+      <span style="font-size:0.9rem;padding:0.3rem 0;display:block;">73 Av. de Turin, 73000</span>
+    </div>
+  </div>
+  <div class="bottom-line">
+    <span>Art'if Coiffure BH — Chambéry</span>
+    <span>Sur rendez-vous</span>
+  </div>
+</footer>
+
+<script>
+  const obs = new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); } });
+  }, {threshold:0.1});
+  document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
+</script>
+
+</body>
+</html>
